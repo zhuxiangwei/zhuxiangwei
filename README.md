@@ -17,7 +17,7 @@ Shenzhen, China · 23 years in A/V since 2003
 
 #### Some concrete things
 
-- Running **Hy4-Flash SQ-128** at 256k context (host-side KV + SSD conversation
+- Running **Hy4-Flash SQ-128** at 320k context (host-side KV + SSD conversation
   cache) on a 128 GB unified-memory mini PC; a 125B MoE (Qwen3.8-Flash-Next,
   Q6_K_XL) previously hit **34.9–36.9 t/s** with 10+ hour sessions at 262K
   context and no throttling — that model has since been retired.
